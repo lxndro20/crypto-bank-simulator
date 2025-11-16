@@ -1,0 +1,49 @@
+# depslib dependency file v1.0
+1761333016 source:c:\users\simon\desktop\test\esercizio2611\esamelabfinito\bancacryptovalute\bancacryptovalute\controlli.c
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	"controlli.h"
+	"dati.h"
+
+1761821015 c:\users\simon\desktop\test\esercizio2611\esamelabfinito\bancacryptovalute\bancacryptovalute\controlli.h
+	"dati.h"
+
+1761824110 source:c:\users\simon\desktop\test\esercizio2611\esamelabfinito\bancacryptovalute\bancacryptovalute\dati.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"dati.h"
+	"controlli.h"
+
+1761824115 c:\users\simon\desktop\test\esercizio2611\esamelabfinito\bancacryptovalute\bancacryptovalute\dati.h
+
+1761821245 source:c:\users\simon\desktop\test\esercizio2611\esamelabfinito\bancacryptovalute\bancacryptovalute\file.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"dati.h"
+
+1761332396 source:c:\users\simon\desktop\test\esercizio2611\esamelabfinito\bancacryptovalute\bancacryptovalute\main.c
+	<stdio.h>
+	<stdlib.h>
+	"dati.h"
+	"file.h"
+	"controlli.h"
+	"funzioni.h"
+
+1761821256 c:\users\simon\desktop\test\esercizio2611\esamelabfinito\bancacryptovalute\bancacryptovalute\file.h
+	"dati.h"
+
+1762192761 c:\users\simon\desktop\test\esercizio2611\esamelabfinito\bancacryptovalute\bancacryptovalute\funzioni.h
+	"dati.h"
+
+1761820987 source:c:\users\simon\desktop\test\esercizio2611\esamelabfinito\bancacryptovalute\bancacryptovalute\funzioni.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"dati.h"
+	"file.h"
+	"controlli.h"
+	"funzioni.h"
+
